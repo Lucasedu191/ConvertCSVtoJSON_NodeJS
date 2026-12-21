@@ -12,6 +12,6 @@
   "dependencies": {
     "csvjson": "^5.1.0",
     "moment": "^2.26.0",
-    "papaparse": "^5.2.0"
+    "papaparse": "^5.7.1"
   }
 }
